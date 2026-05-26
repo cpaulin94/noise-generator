@@ -1,0 +1,2 @@
+[console_scripts]
+noise-generator = noise_generator.main:main

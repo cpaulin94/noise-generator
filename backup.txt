@@ -1,0 +1,12 @@
+
+oh, another thing: can you add a beautiful stereo reverb with wet/dry (default dry) and reverb size control?
+
+also:
+
+multiply 2x the scale of the output waveform.
+
+add an exponential smoothing of the last spectrums (overlay on top of current) current spectrum should be semitransparent, average should be not transparent, so that we get the effective noise spectrum.
+
+Also, i still hear some clipping noise when i turn the knobs, probably due to some sampling overlays.
+
+you can find solutions like making the change more smooth, just avoid the clipping, i accept some latency in timber change after the rotation of the knob.

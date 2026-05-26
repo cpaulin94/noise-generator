@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: noise-generator
+Version: 0.1.0
+Summary: Vintage-style realtime noise generator with spectral shaping and band-pass controls
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.26
+Requires-Dist: sounddevice>=0.4.7
